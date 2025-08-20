@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "City Express",
+        "created_at": "2025-08-19 22:06:20"
+    },
+    {
+        "id": 2,
+        "name": "Metro Liner",
+        "created_at": "2025-08-19 22:06:20"
+    },
+    {
+        "id": 3,
+        "name": "Highway Cruiser",
+        "created_at": "2025-08-19 22:06:20"
+    }
+]

@@ -1,0 +1,15 @@
+RewriteEngine On
+
+# Handle API routes
+RewriteRule ^api/(.*)$ api/index.php/$1 [QSA,L]
+
+# Handle bus reservation routes
+RewriteRule ^reserve/bus/([0-9]+)/?$ reserve/bus/index.php?id=$1 [QSA,L]
+
+# Redirect root to a default page or bus list
+RewriteRule ^$ index.php [L]
+
+# Handle other routes
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]

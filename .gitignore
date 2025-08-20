@@ -1,0 +1,55 @@
+# Railway deployment .gitignore
+
+# Local development files
+php.ini
+php_*.dll
+*.log
+
+# Deployment packages (not needed in git)
+*.zip
+*.7z
+smarterasp_*
+infinityfree_*
+extracted_deployment/
+
+# Local database files
+*.sqlite
+*.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local configuration (keep template files)
+config/database_local.php
+
+# PowerShell scripts (deployment specific)
+Upload-*.ps1
+
+# Test files
+test_*.php
+check_*.php
+setup_*.php
+
+# Documentation that's deployment-specific
+403_TROUBLESHOOTING_GUIDE.md
+README.md
+
+# User data (if any)
+users.json
